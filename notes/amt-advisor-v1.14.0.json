@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.14.0",
+  "name": "AMT Advisor 1.14.0",
+  "body": "﻿First stable release of the AMT Advisor that installs and updates itself.\n\n**Install and updates**\n- Install with Install-AMT-Advisor.cmd (needs Node.js): https://github.com/rmedhurs/app-releases/releases/download/installer/Install-AMT-Advisor.cmd - no GitHub account or GitHub Desktop needed.\n- The app checks for updates itself. A small \"Update\" marker next to the version shows when there is one; nothing is installed until you choose \"Update now\".\n- Click the version (top right) to open the App pane: version, updates with their notes, update channel (stable / beta) and \"Go back\" to the previous version with your data as it was before the update.\n- If an update does not start, the app goes back to the version before by itself.\n\n**Advice and data** (since 1.11.0)\n- Both SOCs shown: \"SOC now\" and separate SOC (voltage) / SOC (counted) columns in the day rows. Each piece of advice says which SOC it uses.\n- Checks that the AMT12-2 values copied in the Charge controller (charged threshold, leisure guard) match your settings history.\n- Battery capacities, AMT current and the SOC table are read from the Charge controller (no need to keep them in step by hand).\n\nYour data stays where it is (OneDrive folder amt-advisor-data).\r\n",
+  "prerelease": false,
+  "published_at": "2026-12-21T20:09:54.441Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.14.0"
+}
