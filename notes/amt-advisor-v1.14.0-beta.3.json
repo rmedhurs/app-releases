@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.14.0-beta.3",
+  "name": "AMT Advisor 1.14.0-beta.3",
+  "body": "App pane instead of section 8.\n\n- Click the version (top right) or the \"Update\" marker to open the App pane over the page: version, updates with their notes and \"Update now\", update channel, and \"Go back\".\n- Section 8 at the bottom of the page is gone; close the pane with x, Esc or a click outside it.\r\n",
+  "prerelease": true,
+  "published_at": "2026-12-21T20:04:55.162Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.14.0-beta.3"
+}
