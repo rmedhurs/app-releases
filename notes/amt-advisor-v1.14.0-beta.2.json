@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.14.0-beta.2",
+  "name": "AMT Advisor 1.14.0-beta.2",
+  "body": "Second beta, to try \"Update now\" and \"Go back\".\n\n- Release notes now load reliably in the update panel, also on shared networks (they no longer use the GitHub API, which limits requests per network).\n- A fixed install link that downloads the installer: https://github.com/rmedhurs/app-releases/releases/download/installer/Install-AMT-Advisor.cmd\n",
+  "prerelease": true,
+  "published_at": "2026-12-21T19:49:50.315Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.14.0-beta.2"
+}
