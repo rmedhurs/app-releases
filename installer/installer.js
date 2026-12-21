@@ -45,7 +45,8 @@ function urls(repo, base = process.env.APP_RELEASES_BASE) {
   const b = base ? base.replace(/\/$/, '') : null;
   return {
     channels: b ? `${b}/channels.json` : `https://raw.githubusercontent.com/${repo}/main/channels.json`,
-    release: (tag) => b ? `${b}/api/releases/tags/${tag}` : `https://api.github.com/repos/${repo}/releases/tags/${tag}`,
+    // release notes as a plain file next to channels.json (not the GitHub API: 60 requests/hour per IP without a login)
+    release: (tag) => b ? `${b}/notes/${tag}.json` : `https://raw.githubusercontent.com/${repo}/main/notes/${tag}.json`,
     asset: (tag, name) => b ? `${b}/download/${tag}/${encodeURIComponent(name)}` : `https://github.com/${repo}/releases/download/${tag}/${encodeURIComponent(name)}`,
     page: (tag) => b ? `${b}/release/${tag}` : `https://github.com/${repo}/releases/tag/${tag}`
   };
