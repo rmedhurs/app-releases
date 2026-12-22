@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.16.0-beta.6",
+  "name": "AMT Advisor 1.16.0-beta.6",
+  "body": "﻿AMT12-2 trickle times, after Ablemail's answer.\n\n- \"Total Trickle Time\" in the Ablemail app is the OFF time: the advisor now reads it that way (cycle = on + off) and labels it so.\n- Only odd values not divisible by 5 reach the AMT (an app bug): with other values the advisor shows the CHANGE \"Trickle times the AMT does not receive\", with Ablemail's recommended 11 s on / 3 s off and the matching Charge controller values (AMT_CYCLE_S 14, AMT_OFF_S 3).\n- The AMT timing check and the trickle-timing advice use the corrected meaning and suggest only usable values.\r\n",
+  "prerelease": true,
+  "published_at": "2026-12-22T16:05:45.654Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.16.0-beta.6"
+}
