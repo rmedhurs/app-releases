@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.15.0",
+  "name": "AMT Advisor 1.15.0",
+  "body": "﻿- Advice texts show a battery's SOC together with its rested voltage, e.g. \"stops charging vStarter at about 63% (12.34 V), below the 90% (12.62 V) target\", and voltages with their SOC, e.g. \"settled to 12.45 V (71%)\".\n- Percentages are written without a space (63%, -3%/day).\n- The app is now called \"AMT Advisor\".\r\n",
+  "prerelease": false,
+  "published_at": "2026-12-22T08:25:43.339Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.15.0"
+}
