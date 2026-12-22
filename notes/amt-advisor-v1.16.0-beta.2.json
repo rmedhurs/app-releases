@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.16.0-beta.2",
+  "name": "AMT Advisor 1.16.0-beta.2",
+  "body": "﻿Charge recordings, fixes (re-import the Node-RED tab \"Charge Recorder\").\n\n- No more \"no such file\" error for rec/index.json when the Charge Recorder tab first starts.\n- The list of stored recordings can no longer be lost if a reading arrives just before it is read at start-up.\n- Reminder: a recording is started with the inject buttons on the Node-RED tab \"Charge Recorder\" (\"Collect now\", \"Collect important: arm\"); the advisor's Collect only copies finished recordings.\r\n",
+  "prerelease": true,
+  "published_at": "2026-12-22T12:01:28.620Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.16.0-beta.2"
+}
