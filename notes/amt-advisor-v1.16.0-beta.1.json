@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.16.0-beta.1",
+  "name": "AMT Advisor 1.16.0-beta.1",
+  "body": "﻿Charge recordings (needs the new Node-RED tab \"Charge Recorder\").\n\n- Record the vehicle battery voltages, the leisure battery current and the relay once a second, started from Node-RED: \"Collect now\" (5 minutes) or \"Collect important\" (stays armed and records each battery switchover, AMT stop or start, high vehicle voltage, alarm or engine start, with 2 minutes before and 5 after).\n- New section \"Charge recordings\": the recordings are copied here on Collect; view each one as a chart, download the raw data, or delete it.\n- The Cerbo keeps up to 10 recordings; when they are full nothing new is recorded until older ones are deleted here.\r\n",
+  "prerelease": true,
+  "published_at": "2026-12-22T11:20:02.018Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.16.0-beta.1"
+}
