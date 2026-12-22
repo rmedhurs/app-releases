@@ -1,7 +1,7 @@
 {
   "amt-advisor": {
     "name": "AMT Advisor",
-    "stable": "1.14.0",
+    "stable": "1.15.0",
     "beta": "1.14.0-beta.3"
   }
 }
