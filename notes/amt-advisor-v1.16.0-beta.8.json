@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.16.0-beta.8",
+  "name": "AMT Advisor 1.16.0-beta.8",
+  "body": "﻿- Fix: after the charged threshold was raised again (12.85 -> 13.20 V), the advisor asked to set the Charge controller's AMT_CHARGED_V back to 12.85 (\"Finish: Vehicle Battery Charged Threshold\"). A finished-change reminder is now dropped once that change has been superseded.\r\n",
+  "prerelease": true,
+  "published_at": "2026-12-23T14:03:37.037Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.16.0-beta.8"
+}
