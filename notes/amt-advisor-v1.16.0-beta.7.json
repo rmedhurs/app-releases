@@ -1,0 +1,8 @@
+{
+  "tag_name": "amt-advisor-v1.16.0-beta.7",
+  "name": "AMT Advisor 1.16.0-beta.7",
+  "body": "﻿- Charge recordings: new Battery column (vAux, vStarter, or both if the relay switched during the recording).\n- A recording interrupted by a Node-RED deploy can now be deleted (needs the Charge Recorder tab of 23 Dec).\n- Knows the flows built on 23 Dec (Charge controller with on 11 / off 3, charged threshold and leisure guard 13.20 V): Collect shows NO DELTA again.\r\n",
+  "prerelease": true,
+  "published_at": "2026-12-23T14:00:02.361Z",
+  "html_url": "https://github.com/rmedhurs/app-releases/releases/tag/amt-advisor-v1.16.0-beta.7"
+}
